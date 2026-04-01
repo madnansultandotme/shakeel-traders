@@ -1,0 +1,64 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-truck"></i> Supplier Details - CBL (Coca Cola Beverages)</h5>
+    <a href="/suppliers" class="btn btn-secondary btn-sm"><i class="fas fa-arrow-left"></i> Back</a>
+  </div>
+  <div class="st-card-body">
+    <div style="background: linear-gradient(135deg, var(--success-green) 0%, #059669 100%); color: white; padding: 25px; border-radius: 10px; margin-bottom: 25px;">
+      <h4 style="margin: 0 0 10px 0;">Current Advance Balance</h4>
+      <h2 style="margin: 0; font-size: 2.5rem;">Rs. 125,000</h2>
+      <p style="margin: 5px 0 0; opacity: 0.9;">Available Credit</p>
+    </div>
+    
+    <ul class="nav nav-tabs" style="border-bottom: 2px solid var(--border-grey); margin-bottom: 25px;">
+      <li class="nav-item">
+        <a class="nav-link active" style="cursor: pointer; padding: 12px 24px; border: none; border-bottom: 3px solid var(--primary-navy); font-weight: 600;">
+          Ledger
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" style="cursor: pointer; padding: 12px 24px; border: none; color: #6B7280;">
+          Stock Receipts
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" style="cursor: pointer; padding: 12px 24px; border: none; color: #6B7280;">
+          Claims
+        </a>
+      </li>
+    </ul>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Reference</th>
+            <th>Debit</th>
+            <th>Credit</th>
+            <th>Balance</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Mar 20, 2026</td>
+            <td><span class="badge badge-success">Advance</span></td>
+            <td>Payment</td>
+            <td>-</td>
+            <td class="text-success"><strong>Rs. 150,000</strong></td>
+            <td><strong>Rs. 150,000</strong></td>
+          </tr>
+          <tr>
+            <td>Mar 25, 2026</td>
+            <td><span class="badge badge-info">Stock Receipt</span></td>
+            <td>#SR-001</td>
+            <td class="text-danger"><strong>Rs. 25,000</strong></td>
+            <td>-</td>
+            <td><strong>Rs. 125,000</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

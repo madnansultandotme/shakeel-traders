@@ -1,0 +1,124 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-receipt"></i> Expenses Management</h5>
+    <button class="btn btn-primary btn-sm" onclick="openModal('addExpenseModal')">
+      <i class="fas fa-plus"></i> Add Expense
+    </button>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <select class="form-select" style="max-width: 200px;">
+          <option value="">All Types</option>
+          <option>Fuel</option>
+          <option>Maintenance</option>
+          <option>Utilities</option>
+          <option>Office Supplies</option>
+          <option>Other</option>
+        </select>
+        <input type="date" class="form-control" style="max-width: 180px;">
+        <input type="date" class="form-control" style="max-width: 180px;">
+        <button class="btn btn-primary">
+          <i class="fas fa-filter"></i> Filter
+        </button>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Expense Type</th>
+            <th>Amount</th>
+            <th>Related User</th>
+            <th>Note</th>
+            <th>Recorded By</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Apr 1, 2026</td>
+            <td><span class="badge badge-info">Fuel</span></td>
+            <td><strong>Rs. 5,000</strong></td>
+            <td>Imran Saleem (Salesman)</td>
+            <td>Monthly fuel allowance</td>
+            <td>Admin</td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-edit"></i>
+              </button>
+              <button class="btn btn-sm btn-danger">
+                <i class="fas fa-trash"></i>
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td>Mar 31, 2026</td>
+            <td><span class="badge badge-warning">Maintenance</span></td>
+            <td><strong>Rs. 8,500</strong></td>
+            <td>-</td>
+            <td>Vehicle repair</td>
+            <td>Admin</td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-trash"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Add Expense Modal -->
+<div id="addExpenseModal" class="modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h5 class="modal-title">Add Expense</h5>
+      <button class="modal-close" onclick="closeModal('addExpenseModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Expense Type *</label>
+          <select class="form-select" required>
+            <option value="">Select type...</option>
+            <option>Fuel</option>
+            <option>Maintenance</option>
+            <option>Utilities</option>
+            <option>Office Supplies</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Amount *</label>
+          <input type="number" class="form-control" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Date *</label>
+          <input type="date" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Related User (Optional)</label>
+          <select class="form-select">
+            <option value="">None</option>
+            <option>Imran Saleem (Salesman)</option>
+            <option>Ahmed Ali (Order Booker)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Note</label>
+          <textarea class="form-control" rows="3"></textarea>
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addExpenseModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="showToast('Expense added!'); closeModal('addExpenseModal')">
+        <i class="fas fa-save"></i> Save Expense
+      </button>
+    </div>
+  </div>
+</div>

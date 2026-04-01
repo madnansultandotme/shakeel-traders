@@ -1,0 +1,47 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-file-invoice"></i> Converted Bills</h5>
+    <a href="/orders" class="btn btn-secondary btn-sm"><i class="fas fa-arrow-left"></i> Back to Orders</a>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="date" class="form-control" style="max-width: 180px;">
+        <input type="date" class="form-control" style="max-width: 180px;">
+        <input type="text" class="form-control" placeholder="Search..." style="max-width: 250px;">
+        <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+      </div>
+    </div>
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Bill Number</th>
+            <th>Shop</th>
+            <th>Order Booker</th>
+            <th>Date</th>
+            <th>Net Amount</th>
+            <th>Outstanding</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#BILL-2501</strong></td>
+            <td>Al-Madina Store</td>
+            <td>Ahmed Ali</td>
+            <td>Apr 1, 2026</td>
+            <td>Rs. 15,500</td>
+            <td class="text-danger">Rs. 10,500</td>
+            <td><span class="badge badge-warning">Partial</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</button>
+              <button class="btn btn-sm btn-info"><i class="fas fa-print"></i> Print</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

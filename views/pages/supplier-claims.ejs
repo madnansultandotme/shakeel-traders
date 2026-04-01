@@ -1,0 +1,84 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-exclamation-triangle"></i> Supplier Claims - CBL</h5>
+    <div style="display: flex; gap: 10px;">
+      <button class="btn btn-primary btn-sm" onclick="openModal('addClaimModal')">
+        <i class="fas fa-plus"></i> New Claim
+      </button>
+      <a href="/suppliers/1" class="btn btn-secondary btn-sm">
+        <i class="fas fa-arrow-left"></i> Back
+      </a>
+    </div>
+  </div>
+  <div class="st-card-body">
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Claim ID</th>
+            <th>Date</th>
+            <th>Reason</th>
+            <th>Claim Value</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#CLM-001</strong></td>
+            <td>Mar 28, 2026</td>
+            <td>Damaged goods</td>
+            <td><strong>Rs. 5,000</strong></td>
+            <td><span class="badge badge-warning">Pending</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</button>
+              <button class="btn btn-sm btn-success" onclick="confirmAction('Mark as cleared?', () => showToast('Claim cleared!'))">
+                <i class="fas fa-check"></i> Clear
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div id="addClaimModal" class="modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h5 class="modal-title">New Claim</h5>
+      <button class="modal-close" onclick="closeModal('addClaimModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Date *</label>
+          <input type="date" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Reason *</label>
+          <select class="form-select" required>
+            <option>Damaged goods</option>
+            <option>Expired products</option>
+            <option>Wrong delivery</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Claim Value *</label>
+          <input type="number" class="form-control" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Description</label>
+          <textarea class="form-control" rows="3"></textarea>
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addClaimModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="showToast('Claim recorded!'); closeModal('addClaimModal')">
+        <i class="fas fa-save"></i> Save Claim
+      </button>
+    </div>
+  </div>
+</div>

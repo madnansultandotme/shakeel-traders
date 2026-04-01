@@ -1,0 +1,78 @@
+<nav id="sidebar">
+  <div class="sidebar-header">
+    <h3>SHAKEEL TRADERS</h3>
+    <p>Distribution ERP</p>
+  </div>
+  <ul class="components">
+    <li class="<%= pageTitle === 'Dashboard' ? 'active' : '' %>">
+      <a href="/dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a>
+    </li>
+    
+    <li class="<%= pageTitle === 'Company Profile' ? 'active' : '' %>">
+      <a href="/company-profile"><i class="fas fa-building"></i> Company Profile</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('User') || pageTitle.includes('Order Booker') || pageTitle.includes('Salesm') ? 'active' : '' %>">
+      <a href="/users"><i class="fas fa-users"></i> User Management</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Route') && !pageTitle.includes('Assignment') ? 'active' : '' %>">
+      <a href="/routes"><i class="fas fa-route"></i> Route Management</a>
+    </li>
+    
+    <li class="<%= pageTitle === 'Route Assignment' ? 'active' : '' %>">
+      <a href="/route-assignment"><i class="fas fa-tasks"></i> Route Assignment</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Shop') ? 'active' : '' %>">
+      <a href="/shops"><i class="fas fa-store"></i> Shop Management</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Product') ? 'active' : '' %>">
+      <a href="/products"><i class="fas fa-box"></i> Product Management</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Stock') ? 'active' : '' %>">
+      <a href="/stock"><i class="fas fa-warehouse"></i> Stock Management</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Order') ? 'active' : '' %>">
+      <a href="/orders"><i class="fas fa-clipboard-list"></i> Order Management</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Direct') ? 'active' : '' %>">
+      <a href="/direct-sales"><i class="fas fa-cash-register"></i> Direct Shop Sales</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Recovery') || pageTitle.includes('Cash Recovery') ? 'active' : '' %>">
+      <a href="/recovery"><i class="fas fa-hand-holding-usd"></i> Cash Recovery</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Supplier') ? 'active' : '' %>">
+      <a href="/suppliers"><i class="fas fa-truck"></i> Supplier Management</a>
+    </li>
+    
+    <li class="<%= pageTitle === 'Centralized Cash' ? 'active' : '' %>">
+      <a href="/cash"><i class="fas fa-money-bill-wave"></i> Centralized Cash</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Salary') ? 'active' : '' %>">
+      <a href="/salary"><i class="fas fa-wallet"></i> Staff Salary</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Expense') ? 'active' : '' %>">
+      <a href="/expenses"><i class="fas fa-receipt"></i> Expenses</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Report') ? 'active' : '' %>">
+      <a href="/reports"><i class="fas fa-chart-bar"></i> Reports</a>
+    </li>
+    
+    <li class="<%= pageTitle.includes('Backup') ? 'active' : '' %>">
+      <a href="/backup"><i class="fas fa-database"></i> Backup & Settings</a>
+    </li>
+  </ul>
+  <div class="sidebar-footer">
+    <p>Version 1.2 | April 2026</p>
+  </div>
+</nav>

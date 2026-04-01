@@ -1,0 +1,93 @@
+<div class="row" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-bottom: 25px;">
+  <a href="/stock/add-manual" class="btn btn-primary" style="padding: 20px; text-decoration: none;">
+    <i class="fas fa-plus-circle" style="font-size: 1.5rem; display: block; margin-bottom: 10px;"></i>
+    Add Stock Manually
+  </a>
+  <a href="/stock/add-supplier" class="btn btn-success" style="padding: 20px; text-decoration: none;">
+    <i class="fas fa-truck-loading" style="font-size: 1.5rem; display: block; margin-bottom: 10px;"></i>
+    Receive from Supplier
+  </a>
+  <a href="/stock/pending-issuance" class="btn btn-warning" style="padding: 20px; text-decoration: none;">
+    <i class="fas fa-clipboard-check" style="font-size: 1.5rem; display: block; margin-bottom: 10px;"></i>
+    Pending Issuances (5)
+  </a>
+  <a href="/stock/pending-returns" class="btn btn-info" style="padding: 20px; text-decoration: none;">
+    <i class="fas fa-undo-alt" style="font-size: 1.5rem; display: block; margin-bottom: 10px;"></i>
+    Pending Returns (3)
+  </a>
+  <a href="/stock/requirement-report" class="btn btn-secondary" style="padding: 20px; text-decoration: none;">
+    <i class="fas fa-chart-line" style="font-size: 1.5rem; display: block; margin-bottom: 10px;"></i>
+    Stock Requirement
+  </a>
+</div>
+
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-warehouse"></i> Warehouse Stock Overview</h5>
+    <button class="btn btn-success btn-sm">
+      <i class="fas fa-file-excel"></i> Export
+    </button>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <input type="text" class="form-control" placeholder="Search products..." style="max-width: 300px;">
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Product</th>
+            <th>Cartons</th>
+            <th>Loose Units</th>
+            <th>Total Units</th>
+            <th>Last Movement</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SKU001</strong></td>
+            <td>Coca Cola 1.5L</td>
+            <td>150</td>
+            <td>3,600</td>
+            <td>7,200</td>
+            <td>2 hours ago</td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-history"></i> History
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>SKU002</strong></td>
+            <td>Pepsi 1.5L</td>
+            <td>120</td>
+            <td>2,880</td>
+            <td>5,760</td>
+            <td>5 hours ago</td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-history"></i> History
+              </button>
+            </td>
+          </tr>
+          <tr style="background: #FEF3C7;">
+            <td><strong>SKU003</strong></td>
+            <td>Sprite 1.5L</td>
+            <td class="text-danger"><strong>8</strong></td>
+            <td class="text-danger"><strong>192</strong></td>
+            <td class="text-danger"><strong>384</strong></td>
+            <td>1 day ago</td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-history"></i> History
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

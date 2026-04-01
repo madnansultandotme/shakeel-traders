@@ -1,0 +1,104 @@
+<div class="row" style="display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 20px; margin-bottom: 30px;">
+  <div class="kpi-card success">
+    <div class="kpi-icon"><i class="fas fa-truck-moving"></i></div>
+    <div class="kpi-label">Salesman Sales Cash</div>
+    <div class="kpi-value">Rs. 38,750</div>
+    <div class="kpi-change">Today</div>
+  </div>
+  
+  <div class="kpi-card info">
+    <div class="kpi-icon"><i class="fas fa-hand-holding-usd"></i></div>
+    <div class="kpi-label">Recovery Cash</div>
+    <div class="kpi-value">Rs. 52,800</div>
+    <div class="kpi-change">Today</div>
+  </div>
+  
+  <div class="kpi-card warning">
+    <div class="kpi-icon"><i class="fas fa-truck"></i></div>
+    <div class="kpi-label">Delivery Man Cash</div>
+    <div class="kpi-value">Rs. 18,500</div>
+    <div class="kpi-change">Today</div>
+  </div>
+  
+  <div class="kpi-card" style="background: linear-gradient(135deg, #8B5CF6 0%, #7C3AED 100%);">
+    <div class="kpi-icon"><i class="fas fa-money-bill-wave"></i></div>
+    <div class="kpi-label">Total Cash Today</div>
+    <div class="kpi-value">Rs. 110,050</div>
+    <div class="kpi-change">All sources</div>
+  </div>
+</div>
+
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-money-bill-wave"></i> Centralized Cash Flow</h5>
+    <div style="display: flex; gap: 10px;">
+      <button class="btn btn-primary btn-sm">
+        <i class="fas fa-calendar-day"></i> Today
+      </button>
+      <button class="btn btn-secondary btn-sm">
+        <i class="fas fa-calendar-alt"></i> This Month
+      </button>
+      <button class="btn btn-success btn-sm">
+        <i class="fas fa-file-excel"></i> Export
+      </button>
+    </div>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="date" class="form-control" style="max-width: 180px;" placeholder="From Date">
+        <input type="date" class="form-control" style="max-width: 180px;" placeholder="To Date">
+        <select class="form-select" style="max-width: 200px;">
+          <option value="">All Entry Types</option>
+          <option>Salesman Sales</option>
+          <option>Recovery</option>
+          <option>Delivery Man</option>
+        </select>
+        <button class="btn btn-primary">
+          <i class="fas fa-filter"></i> Filter
+        </button>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Date/Time</th>
+            <th>Entry Type</th>
+            <th>Amount</th>
+            <th>Source Reference</th>
+            <th>Recorded By</th>
+            <th>Payment Method</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Apr 1, 2026 09:30 AM</td>
+            <td><span class="badge badge-success">Salesman Sales</span></td>
+            <td><strong>Rs. 15,200</strong></td>
+            <td>Salesman: Imran Saleem</td>
+            <td>Admin</td>
+            <td>Cash</td>
+          </tr>
+          <tr>
+            <td>Apr 1, 2026 11:15 AM</td>
+            <td><span class="badge badge-info">Recovery</span></td>
+            <td><strong>Rs. 10,500</strong></td>
+            <td>Bill #BILL-2501</td>
+            <td>Ahmed Ali (Booker)</td>
+            <td>Cash</td>
+          </tr>
+          <tr>
+            <td>Apr 1, 2026 02:45 PM</td>
+            <td><span class="badge badge-warning">Delivery Man</span></td>
+            <td><strong>Rs. 8,300</strong></td>
+            <td>Bill #BILL-2550</td>
+            <td>Admin</td>
+            <td>Cash</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

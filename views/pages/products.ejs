@@ -1,0 +1,128 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-box"></i> Product Management</h5>
+    <button class="btn btn-primary btn-sm" onclick="openModal('addProductModal')">
+      <i class="fas fa-plus"></i> Add Product
+    </button>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="text" class="form-control" placeholder="Search by SKU or name..." style="max-width: 300px;">
+        <select class="form-select" style="max-width: 200px;">
+          <option value="">All Status</option>
+          <option>Active</option>
+          <option>Inactive</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>SKU</th>
+            <th>Product Name</th>
+            <th>Brand</th>
+            <th>Stock (C/L)</th>
+            <th>Retail Price</th>
+            <th>Wholesale Price</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>SKU001</strong></td>
+            <td>Coca Cola 1.5L</td>
+            <td>Coca Cola</td>
+            <td>150 / 3600</td>
+            <td>Rs. 120</td>
+            <td>Rs. 110</td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-ban"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>SKU002</strong></td>
+            <td>Pepsi 1.5L</td>
+            <td>PepsiCo</td>
+            <td>120 / 2880</td>
+            <td>Rs. 120</td>
+            <td>Rs. 110</td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-ban"></i></button>
+            </td>
+          </tr>
+          <tr style="background: #FEF3C7;">
+            <td><strong>SKU003</strong></td>
+            <td>Sprite 1.5L</td>
+            <td>Coca Cola</td>
+            <td class="text-danger"><strong>8 / 192</strong></td>
+            <td>Rs. 120</td>
+            <td>Rs. 110</td>
+            <td><span class="badge badge-warning">Low Stock</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-ban"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Add Product Modal -->
+<div id="addProductModal" class="modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h5 class="modal-title">Add New Product</h5>
+      <button class="modal-close" onclick="closeModal('addProductModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form>
+        <div class="form-group">
+          <label class="form-label">SKU Code *</label>
+          <input type="text" class="form-control" placeholder="Unique SKU" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Product Name *</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Brand</label>
+          <input type="text" class="form-control">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Units per Carton *</label>
+          <input type="number" class="form-control" value="24" required>
+        </div>
+        <div class="row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+          <div class="form-group">
+            <label class="form-label">Retail Price *</label>
+            <input type="number" class="form-control" step="0.01" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Wholesale Price *</label>
+            <input type="number" class="form-control" step="0.01" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Low Stock Threshold</label>
+          <input type="number" class="form-control" value="10">
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addProductModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="showToast('Product added successfully!'); closeModal('addProductModal')">
+        <i class="fas fa-save"></i> Save Product
+      </button>
+    </div>
+  </div>
+</div>

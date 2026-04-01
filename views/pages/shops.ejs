@@ -1,0 +1,125 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-store"></i> Shop Management</h5>
+    <div style="display: flex; gap: 10px;">
+      <button class="btn btn-success btn-sm">
+        <i class="fas fa-file-csv"></i> Import CSV
+      </button>
+      <button class="btn btn-primary btn-sm" onclick="openModal('addShopModal')">
+        <i class="fas fa-plus"></i> Add Shop
+      </button>
+    </div>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="text" class="form-control" placeholder="Search shops..." style="max-width: 300px;">
+        <select class="form-select" style="max-width: 200px;">
+          <option value="">All Routes</option>
+          <option>Gulberg Route</option>
+          <option>Model Town Route</option>
+        </select>
+        <select class="form-select" style="max-width: 200px;">
+          <option value="">All Types</option>
+          <option>Retail</option>
+          <option>Wholesale</option>
+        </select>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Shop Name</th>
+            <th>Owner</th>
+            <th>Route</th>
+            <th>Type</th>
+            <th>Outstanding</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Al-Madina Store</strong></td>
+            <td>Tariq Mahmood</td>
+            <td>Gulberg Route</td>
+            <td><span class="badge badge-info">Retail</span></td>
+            <td class="text-danger"><strong>Rs. 15,500</strong></td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>
+              <a href="/shops/1" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i></a>
+              <a href="/shops/1/ledger" class="btn btn-sm btn-info"><i class="fas fa-book"></i></a>
+              <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Bismillah Traders</strong></td>
+            <td>Asif Ali</td>
+            <td>Model Town Route</td>
+            <td><span class="badge badge-warning">Wholesale</span></td>
+            <td class="text-danger"><strong>Rs. 28,300</strong></td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>
+              <a href="/shops/2" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i></a>
+              <a href="/shops/2/ledger" class="btn btn-sm btn-info"><i class="fas fa-book"></i></a>
+              <button class="btn btn-sm btn-warning"><i class="fas fa-edit"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Add Shop Modal -->
+<div id="addShopModal" class="modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h5 class="modal-title">Add New Shop</h5>
+      <button class="modal-close" onclick="closeModal('addShopModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Shop Name *</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Owner Name *</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Contact Number *</label>
+          <input type="tel" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Address</label>
+          <textarea class="form-control" rows="2"></textarea>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Route *</label>
+          <select class="form-select" required>
+            <option value="">Select Route</option>
+            <option>Gulberg Route</option>
+            <option>Model Town Route</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Shop Type *</label>
+          <select class="form-select" required>
+            <option value="retail">Retail</option>
+            <option value="wholesale">Wholesale</option>
+          </select>
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addShopModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="showToast('Shop added successfully!'); closeModal('addShopModal')">
+        <i class="fas fa-save"></i> Save Shop
+      </button>
+    </div>
+  </div>
+</div>

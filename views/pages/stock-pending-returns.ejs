@@ -1,0 +1,43 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-undo-alt"></i> Pending Return Requests</h5>
+    <a href="/stock" class="btn btn-secondary btn-sm"><i class="fas fa-arrow-left"></i> Back to Stock</a>
+  </div>
+  <div class="st-card-body">
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Return ID</th>
+            <th>Salesman</th>
+            <th>Date</th>
+            <th>Issued</th>
+            <th>Returned</th>
+            <th>Sold</th>
+            <th>Sale Value</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#RET-001</strong></td>
+            <td>Imran Saleem</td>
+            <td>Apr 1, 2026 06:00 PM</td>
+            <td>50 cartons</td>
+            <td>12 cartons</td>
+            <td>38 cartons</td>
+            <td><strong>Rs. 45,600</strong></td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-eye"></i> View
+              </button>
+              <button class="btn btn-sm btn-success" onclick="confirmAction('Approve this return?', () => showToast('Return approved!'))">
+                <i class="fas fa-check"></i> Approve
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,72 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-cash-register"></i> Direct Shop Sales</h5>
+    <a href="/direct-sales/new" class="btn btn-primary btn-sm">
+      <i class="fas fa-plus"></i> Create New Bill
+    </a>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="date" class="form-control" style="max-width: 180px;" placeholder="From Date">
+        <input type="date" class="form-control" style="max-width: 180px;" placeholder="To Date">
+        <input type="text" class="form-control" placeholder="Search by shop or bill..." style="max-width: 250px;">
+        <button class="btn btn-primary">
+          <i class="fas fa-search"></i> Search
+        </button>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Bill Number</th>
+            <th>Shop</th>
+            <th>Date</th>
+            <th>Items</th>
+            <th>Gross Amount</th>
+            <th>Advance Deducted</th>
+            <th>Net Amount</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#BILL-3001</strong></td>
+            <td>Al-Madina Store</td>
+            <td>Apr 1, 2026</td>
+            <td>5 items</td>
+            <td>Rs. 12,000</td>
+            <td>Rs. 2,000</td>
+            <td><strong>Rs. 10,000</strong></td>
+            <td><span class="badge badge-success">Completed</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary">
+                <i class="fas fa-eye"></i> View
+              </button>
+              <button class="btn btn-sm btn-info">
+                <i class="fas fa-print"></i> Print
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>#BILL-3002</strong></td>
+            <td>Bismillah Traders</td>
+            <td>Apr 1, 2026</td>
+            <td>8 items</td>
+            <td>Rs. 18,500</td>
+            <td>Rs. 0</td>
+            <td><strong>Rs. 18,500</strong></td>
+            <td><span class="badge badge-success">Completed</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-eye"></i> View</button>
+              <button class="btn btn-sm btn-info"><i class="fas fa-print"></i> Print</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

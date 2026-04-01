@@ -1,0 +1,50 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-clock"></i> Pending Orders</h5>
+    <a href="/orders" class="btn btn-secondary btn-sm"><i class="fas fa-arrow-left"></i> Back</a>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="text" class="form-control" placeholder="Search..." style="max-width: 250px;">
+        <select class="form-select" style="max-width: 180px;">
+          <option value="">All Bookers</option>
+          <option>Ahmed Ali</option>
+          <option>Hassan Khan</option>
+        </select>
+        <input type="date" class="form-control" style="max-width: 180px;">
+        <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Booker</th>
+            <th>Shop</th>
+            <th>Items</th>
+            <th>Value</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#ORD-1001</strong></td>
+            <td>Ahmed Ali</td>
+            <td>Al-Madina Store</td>
+            <td>8 items</td>
+            <td>Rs. 12,500</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+            <td>
+              <a href="/orders/1" class="btn btn-sm btn-primary"><i class="fas fa-eye"></i></a>
+              <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Convert</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

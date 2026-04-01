@@ -1,0 +1,160 @@
+<div class="row" style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-bottom: 25px;">
+  <div class="kpi-card warning">
+    <div class="kpi-icon"><i class="fas fa-clock"></i></div>
+    <div class="kpi-label">Pending Orders</div>
+    <div class="kpi-value">28</div>
+    <div class="kpi-change">Awaiting conversion</div>
+  </div>
+  
+  <div class="kpi-card success">
+    <div class="kpi-icon"><i class="fas fa-check-circle"></i></div>
+    <div class="kpi-label">Converted Today</div>
+    <div class="kpi-value">45</div>
+    <div class="kpi-change">Rs. 75,200 value</div>
+  </div>
+  
+  <div class="kpi-card danger">
+    <div class="kpi-icon"><i class="fas fa-times-circle"></i></div>
+    <div class="kpi-label">Stock Adjusted</div>
+    <div class="kpi-value">12</div>
+    <div class="kpi-change">Due to unavailability</div>
+  </div>
+</div>
+
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-clipboard-list"></i> Pending Orders</h5>
+    <a href="/orders/converted-bills" class="btn btn-success btn-sm">
+      <i class="fas fa-file-invoice"></i> View Converted Bills
+    </a>
+  </div>
+  <div class="st-card-body">
+    <div class="filters-bar">
+      <div class="row">
+        <input type="text" class="form-control" placeholder="Search orders..." style="max-width: 250px;">
+        <select class="form-select" style="max-width: 180px;">
+          <option value="">All Bookers</option>
+          <option>Ahmed Ali</option>
+          <option>Hassan Khan</option>
+        </select>
+        <select class="form-select" style="max-width: 180px;">
+          <option value="">All Routes</option>
+          <option>Gulberg Route</option>
+          <option>Model Town Route</option>
+        </select>
+        <input type="date" class="form-control" style="max-width: 180px;">
+      </div>
+    </div>
+    
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Booker</th>
+            <th>Route</th>
+            <th>Shop</th>
+            <th>Items</th>
+            <th>Total Value</th>
+            <th>Status</th>
+            <th>Created</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#ORD-1001</strong></td>
+            <td>Ahmed Ali</td>
+            <td>Gulberg Route</td>
+            <td>Al-Madina Store</td>
+            <td>8 items</td>
+            <td>Rs. 12,500</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+            <td>2 hours ago</td>
+            <td>
+              <button class="btn btn-sm btn-primary" onclick="openModal('viewOrderModal')">
+                <i class="fas fa-eye"></i>
+              </button>
+              <button class="btn btn-sm btn-success" onclick="confirmAction('Convert this order to bill?', () => showToast('Order converted to bill!'))">
+                <i class="fas fa-check"></i> Convert
+              </button>
+              <button class="btn btn-sm btn-danger">
+                <i class="fas fa-times"></i>
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>#ORD-1002</strong></td>
+            <td>Hassan Khan</td>
+            <td>Model Town Route</td>
+            <td>Bismillah Traders</td>
+            <td>12 items</td>
+            <td>Rs. 18,750</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+            <td>3 hours ago</td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-eye"></i></button>
+              <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Convert</button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-times"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- View Order Modal -->
+<div id="viewOrderModal" class="modal">
+  <div class="modal-dialog" style="max-width: 800px;">
+    <div class="modal-header">
+      <h5 class="modal-title">Order Details - #ORD-1001</h5>
+      <button class="modal-close" onclick="closeModal('viewOrderModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px; padding: 15px; background: #F9FAFB; border-radius: 8px;">
+        <div>
+          <p><strong>Order Booker:</strong> Ahmed Ali</p>
+          <p><strong>Shop:</strong> Al-Madina Store</p>
+          <p><strong>Route:</strong> Gulberg Route</p>
+        </div>
+        <div>
+          <p><strong>Order Date:</strong> April 1, 2026</p>
+          <p><strong>Status:</strong> <span class="badge badge-warning">Pending</span></p>
+          <p><strong>Total Value:</strong> Rs. 12,500</p>
+        </div>
+      </div>
+      
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Ordered Qty</th>
+            <th>Unit Price</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Coca Cola 1.5L</td>
+            <td>5 cartons</td>
+            <td>Rs. 2,880</td>
+            <td>Rs. 14,400</td>
+          </tr>
+          <tr>
+            <td>Pepsi 1.5L</td>
+            <td>3 cartons</td>
+            <td>Rs. 2,880</td>
+            <td>Rs. 8,640</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('viewOrderModal')">Close</button>
+      <button class="btn btn-success" onclick="showToast('Order converted to bill!'); closeModal('viewOrderModal')">
+        <i class="fas fa-check"></i> Convert to Bill
+      </button>
+    </div>
+  </div>
+</div>

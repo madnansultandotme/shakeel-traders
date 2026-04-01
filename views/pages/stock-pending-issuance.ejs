@@ -1,0 +1,83 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-clipboard-check"></i> Pending Issuance Requests</h5>
+    <a href="/stock" class="btn btn-secondary btn-sm">
+      <i class="fas fa-arrow-left"></i> Back to Stock
+    </a>
+  </div>
+  <div class="st-card-body">
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Request ID</th>
+            <th>Salesman</th>
+            <th>Date</th>
+            <th>Total Items</th>
+            <th>Total Cartons</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>#ISS-001</strong></td>
+            <td>Imran Saleem</td>
+            <td>Apr 1, 2026 08:00 AM</td>
+            <td>12 products</td>
+            <td>50 cartons</td>
+            <td><span class="badge badge-warning">Pending</span></td>
+            <td>
+              <button class="btn btn-sm btn-primary" onclick="openModal('viewIssuanceModal')">
+                <i class="fas fa-eye"></i> View
+              </button>
+              <button class="btn btn-sm btn-success" onclick="confirmAction('Approve this issuance?', () => showToast('Issuance approved!'))">
+                <i class="fas fa-check"></i> Approve
+              </button>
+              <button class="btn btn-sm btn-danger">
+                <i class="fas fa-times"></i> Reject
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div id="viewIssuanceModal" class="modal">
+  <div class="modal-dialog" style="max-width: 800px;">
+    <div class="modal-header">
+      <h5 class="modal-title">Issuance Request Details - #ISS-001</h5>
+      <button class="modal-close" onclick="closeModal('viewIssuanceModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Salesman:</strong> Imran Saleem</p>
+      <p><strong>Date:</strong> Apr 1, 2026 08:00 AM</p>
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Requested Cartons</th>
+            <th>Requested Loose</th>
+            <th>Available Stock</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Coca Cola 1.5L</td>
+            <td>20</td>
+            <td>0</td>
+            <td class="text-success">150 cartons available</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('viewIssuanceModal')">Close</button>
+      <button class="btn btn-success" onclick="showToast('Issuance approved!'); closeModal('viewIssuanceModal')">
+        <i class="fas fa-check"></i> Approve
+      </button>
+    </div>
+  </div>
+</div>

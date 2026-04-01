@@ -1,0 +1,88 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-truck-moving"></i> Salesmen</h5>
+    <div style="display: flex; gap: 10px;">
+      <button class="btn btn-primary btn-sm" onclick="openModal('addUserModal')">
+        <i class="fas fa-plus"></i> Add Salesman
+      </button>
+      <a href="/users" class="btn btn-secondary btn-sm">
+        <i class="fas fa-arrow-left"></i> Back
+      </a>
+    </div>
+  </div>
+  <div class="st-card-body">
+    <div class="table-responsive">
+      <table class="st-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Username</th>
+            <th>Contact</th>
+            <th>Status</th>
+            <th>Created At</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Imran Saleem</strong></td>
+            <td>imran.saleem</td>
+            <td>+92 302 3333333</td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>Jan 10, 2026</td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-ban"></i></button>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Kamran Iqbal</strong></td>
+            <td>kamran.iqbal</td>
+            <td>+92 303 4444444</td>
+            <td><span class="badge badge-success">Active</span></td>
+            <td>Jan 12, 2026</td>
+            <td>
+              <button class="btn btn-sm btn-primary"><i class="fas fa-edit"></i></button>
+              <button class="btn btn-sm btn-danger"><i class="fas fa-ban"></i></button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div id="addUserModal" class="modal">
+  <div class="modal-dialog">
+    <div class="modal-header">
+      <h5 class="modal-title">Add Salesman</h5>
+      <button class="modal-close" onclick="closeModal('addUserModal')">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form>
+        <div class="form-group">
+          <label class="form-label">Full Name *</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Username *</label>
+          <input type="text" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password *</label>
+          <input type="password" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Contact Number *</label>
+          <input type="tel" class="form-control" required>
+        </div>
+      </form>
+    </div>
+    <div class="modal-footer">
+      <button class="btn btn-secondary" onclick="closeModal('addUserModal')">Cancel</button>
+      <button class="btn btn-primary" onclick="showToast('User added!'); closeModal('addUserModal')">
+        <i class="fas fa-save"></i> Save User
+      </button>
+    </div>
+  </div>
+</div>

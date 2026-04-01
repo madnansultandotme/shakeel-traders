@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Shakeel Traders ERP</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <div style="font-size: 3rem; color: var(--accent-gold); margin-bottom: 15px;">
+          <i class="fas fa-warehouse"></i>
+        </div>
+        <h2>SHAKEEL TRADERS</h2>
+        <p>Distribution ERP System</p>
+      </div>
+      
+      <form action="/login" method="POST">
+        <div class="form-group">
+          <label class="form-label">Username</label>
+          <div style="position: relative;">
+            <i class="fas fa-user" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: #6B7280;"></i>
+            <input type="text" class="form-control" name="username" placeholder="Enter your username" 
+                   style="padding-left: 45px;" required autofocus>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <div style="position: relative;">
+            <i class="fas fa-lock" style="position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: #6B7280;"></i>
+            <input type="password" class="form-control" name="password" placeholder="Enter your password" 
+                   style="padding-left: 45px;" required>
+          </div>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px; font-size: 1rem; margin-top: 10px;">
+          <i class="fas fa-sign-in-alt"></i> Login
+        </button>
+      </form>
+      
+      <div style="margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border-grey); text-align: center;">
+        <p style="color: #6B7280; font-size: 0.85rem; margin: 0;">
+          <i class="fas fa-shield-alt"></i> Secure Offline-First System
+        </p>
+        <p style="color: #9CA3AF; font-size: 0.75rem; margin-top: 10px;">
+          Version 1.2 | April 2026
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

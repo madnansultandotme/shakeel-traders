@@ -1,0 +1,39 @@
+<div class="st-card">
+  <div class="st-card-header">
+    <h5><i class="fas fa-plus-circle"></i> Add Stock Manually</h5>
+    <a href="/stock" class="btn btn-secondary btn-sm"><i class="fas fa-arrow-left"></i> Back</a>
+  </div>
+  <div class="st-card-body">
+    <form>
+      <div class="form-group">
+        <label class="form-label">Product *</label>
+        <select class="form-select" required>
+          <option value="">Select product...</option>
+          <option>Coca Cola 1.5L - SKU001</option>
+          <option>Pepsi 1.5L - SKU002</option>
+        </select>
+      </div>
+      <div class="row" style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+        <div class="form-group">
+          <label class="form-label">Cartons *</label>
+          <input type="number" class="form-control" value="0" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Loose Units *</label>
+          <input type="number" class="form-control" value="0" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Date *</label>
+        <input type="date" class="form-control" required>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Note</label>
+        <textarea class="form-control" rows="3"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" onclick="event.preventDefault(); showToast('Stock added!'); window.location.href='/stock'">
+        <i class="fas fa-save"></i> Add Stock
+      </button>
+    </form>
+  </div>
+</div>
